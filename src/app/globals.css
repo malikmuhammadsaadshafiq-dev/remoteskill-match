@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #EA580C;
+  --secondary: #0EA5E9;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
